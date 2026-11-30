@@ -32,7 +32,7 @@ class Solution {
                 maxLength = Math.max(maxLength, right - left + 1);
             }
         }
-        
+    
         // If maxLength wasn't updated, a valid subarray doesn't exist
         return maxLength == -1 ? -1 : nums.length - maxLength;
     }
